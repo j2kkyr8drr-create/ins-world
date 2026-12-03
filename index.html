@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#170d1d" />
+  <meta name="description" content="Welcome to Lin's World — a little universe made of love." />
+  <title>Lin's World — Rose Galaxy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#130b18;--panel:rgba(255,240,249,.075);--line:rgba(255,220,241,.18);--pink:#f2a9ce;--rose:#c86f9f;--pale:#ffe8f4;--silver:#d8cbd8;--muted:#cbb9ca;--gold:#d9b8c8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#48213e 0%,#211126 37%,#100a15 78%);color:#fff5fb;font-family:'Prompt',sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 75% 11%,#ffd9ed 98%,transparent),radial-gradient(2px 2px at 88% 67%,#fff 98%,transparent),radial-gradient(1px 1px at 42% 79%,#fff 98%,transparent),radial-gradient(1px 1px at 20% 88%,#f8b8db 98%,transparent);background-size:260px 260px;opacity:.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92vw);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(18,9,22,.72);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font:italic 600 25px 'Playfair Display';letter-spacing:.5px;color:var(--pale)}.brand span{color:var(--pink)}
+    .navlinks{display:flex;gap:25px;font-size:13px;color:#ead9e5}.navlinks a{transition:.25s}.navlinks a:hover{color:var(--pink)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:30px;padding:8px 12px}
+    .hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:70px 0 65px;position:relative}
+    .eyebrow{font-size:11px;letter-spacing:4px;color:#e9a8cc;text-transform:uppercase}.hero h1{font:600 clamp(48px,7vw,86px)/.98 'Playfair Display';margin:18px 0 20px;letter-spacing:-2px}.hero h1 em{color:var(--pink);font-weight:500}.hero p{max-width:470px;color:#d9c6d5;line-height:1.95;font-size:15px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 22px;border-radius:99px;border:1px solid rgba(255,210,235,.35);font-size:13px;transition:.25s;display:inline-flex;align-items:center;gap:8px}.btn.primary{background:linear-gradient(120deg,#e9a1c6,#a95787);color:#230f20;border:0;box-shadow:0 8px 30px #d66ca633}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #d66ca633}
+    .portrait-wrap{position:relative;display:grid;place-items:center;min-height:530px}.halo{position:absolute;width:min(430px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ed9fc533 0%,#a84d8730 42%,transparent 70%);filter:blur(10px);animation:pulse 5s ease-in-out infinite}
+    .orbit{position:absolute;width:440px;max-width:95%;aspect-ratio:1;border:1px solid #f6c3df44;border-radius:50%;animation:spin 32s linear infinite}.orbit:before,.orbit:after{content:"✦";position:absolute;color:#ffe2f2;text-shadow:0 0 15px #ffacd8}.orbit:before{top:7%;left:17%}.orbit:after{right:8%;bottom:20%}
+    .portrait{width:min(390px,83%);height:490px;object-fit:cover;object-position:50% 30%;border-radius:48% 48% 25px 25px;border:1px solid #f9d6e9aa;box-shadow:0 0 0 8px #f3b9d51a,0 25px 80px #0009;position:relative;animation:float 5s ease-in-out infinite;mask-image:linear-gradient(#000 84%,transparent 100%)}
+    .floating-tag{position:absolute;bottom:48px;right:0;background:#2a172bba;border:1px solid var(--line);backdrop-filter:blur(12px);padding:12px 17px;border-radius:15px;font-size:12px;color:#f8d9e9;box-shadow:0 12px 30px #0005}
+    .spark{position:absolute;color:#f6c5df;animation:twinkle 2.5s infinite alternate}.s1{top:13%;left:8%;font-size:24px}.s2{top:22%;right:7%;font-size:17px;animation-delay:.7s}.s3{bottom:18%;left:4%;font-size:20px;animation-delay:1.2s}
+    section{padding:82px 0}.section-head{text-align:center;margin-bottom:38px}.kicker{font-size:10px;letter-spacing:4px;color:var(--pink)}h2{font:600 clamp(34px,5vw,48px) 'Playfair Display';margin:10px 0;color:#fff0f8}h2 em{color:var(--pink);font-weight:500}.section-head p{color:var(--muted);font-size:13px}
+    .profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.glass{background:linear-gradient(135deg,#ffffff12,#ffffff05);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 20px 60px #0002;backdrop-filter:blur(12px)}
+    .identity{display:flex;align-items:center;gap:16px;margin-bottom:22px}.avatar{width:68px;height:68px;object-fit:cover;border-radius:50%;border:2px solid #f3b8d7;box-shadow:0 0 25px #e99ac755}.identity h3{font:600 25px 'Playfair Display';margin:0}.identity small{color:#d9a9c5}
+    .facts{display:grid;gap:13px}.fact{display:grid;grid-template-columns:115px 1fr;gap:10px;font-size:13px;line-height:1.7}.fact b{color:#efb4d2;font-weight:500}.fact span{color:#eadce6}
+    .quote{font:italic 21px/1.6 'Playfair Display';color:#f7d6e8;text-align:center;padding:35px 28px}.quote small{display:block;font:12px 'Prompt';color:#c9afc1;margin-top:12px}
+    .social-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.social{padding:20px 13px;text-align:center;border:1px solid var(--line);background:#ffffff09;border-radius:18px;transition:.25s}.social:hover{transform:translateY(-6px);background:#e89cc51b;border-color:#edafd0}.social .ico{font-size:25px;display:block;margin-bottom:9px}.social b{font-size:13px;display:block}.social small{font-size:10px;color:#cdb6c8}
+    .support{background:linear-gradient(135deg,#57274666,#25152c99);border:1px solid #f4c1df44;border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr 250px;gap:35px;align-items:center}.support h3{font:600 34px 'Playfair Display';margin:8px 0}.support p{color:#d9c4d4;line-height:1.9;font-size:13px}.qr{background:#fff8fc;color:#48213c;border-radius:18px;padding:16px;text-align:center;min-height:240px;display:grid;place-items:center}.qr-box{width:100%;max-width:205px;border-radius:10px;overflow:hidden;background:#fff}.qr-box img{display:block;width:100%;height:auto}.qr small{font-size:10px;color:#986a86}
+    footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:#bfa9bc;font-size:11px}footer strong{font:italic 20px 'Playfair Display';color:#f0b7d4}
+    .petal{position:fixed;top:-30px;z-index:10;pointer-events:none;color:#f1a9cb;opacity:.5;animation:fall linear infinite}.p1{left:8%;animation-duration:17s}.p2{left:37%;animation-duration:22s;animation-delay:4s}.p3{left:79%;animation-duration:19s;animation-delay:8s}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}@keyframes pulse{50%{transform:scale(1.12);opacity:.7}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes twinkle{to{opacity:.25;transform:scale(.7)}}@keyframes fall{to{transform:translate(80px,110vh) rotate(520deg)}}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#1b1020;padding:20px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:50px;text-align:center;gap:0}.hero p{margin:0 auto}.actions{justify-content:center}.portrait-wrap{min-height:440px}.portrait{height:420px;width:min(330px,80%)}.floating-tag{right:3%;bottom:30px}.profile-grid{grid-template-columns:1fr}.social-grid{grid-template-columns:repeat(2,1fr)}.support{grid-template-columns:1fr;text-align:center;padding:26px}.qr{max-width:260px;margin:auto;width:100%}section{padding:62px 0}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <span class="petal p1">✿</span><span class="petal p2">✧</span><span class="petal p3">❀</span>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#home">Lin's <span>World</span> ♡</a>
+    <nav class="navlinks" id="navlinks"><a href="#home">HOME</a><a href="#profile">PROFILE</a><a href="#connect">CONNECT</a><a href="#support">DONATE</a></nav>
+    <button class="menu" id="menu" aria-label="Open menu">☰</button>
+  </div></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">✦ Welcome to my little universe ✦</div>
+        <h1>Welcome to<br><em>Lin's World</em></h1>
+        <p>พื้นที่เล็ก ๆ ที่เต็มไปด้วยดอกกุหลาบ แสงดาว และความสุข ยินดีต้อนรับทุกคนเข้าสู่จักรวาลของลินนะคะ ♡</p>
+        <div class="actions"><a class="btn primary" href="#profile">Discover Lin ✧</a><a class="btn" href="#connect">Connect with me ↗</a></div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="halo"></div><div class="orbit"></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span>
+        <img class="portrait" src="assets/lin-main.jpeg" alt="Lin — pink-haired character portrait">
+        <div class="floating-tag">♡ 𝒜 little star in your galaxy</div>
+      </div>
+    </div>
+
+    <section id="profile"><div class="wrap">
+      <div class="section-head"><div class="kicker">GET TO KNOW ME</div><h2>Lin <em>Operating Card</em></h2><p>มาทำความรู้จักเจ้าของจักรวาลนี้กันนะ</p></div>
+      <div class="profile-grid">
+        <article class="glass">
+          <div class="identity"><img class="avatar" src="assets/lin-main.jpeg" alt=""><div><h3>ลิน / ลิลิน ลดา</h3><small>Homelin · LIN'S WORLD</small></div></div>
+          <div class="facts">
+            <div class="fact"><b>✿ Name</b><span>ลิน / ลิลิน ลดา (Homelin)</span></div>
+            <div class="fact"><b>♡ Vibes</b><span>ยิ้มง่าย ใจดี พลังบวกเต็มร้อย ⁺◟✿</span></div>
+            <div class="fact"><b>✧ Specialty</b><span>สายคราฟต์บอทสุดเท่ห์</span></div>
+            <div class="fact"><b>☾ Personality</b><span>ENTJ</span></div>
+            <div class="fact"><b>✦ Gender</b><span>หญิง</span></div>
+          </div>
+        </article>
+        <article class="glass quote">“ฝากกดติดตาม เอ็นดู และเติบโตไปด้วยกันในทุก ๆ ช่องทางเลยนะคะ”<small>WITH LOVE, LIN ♡</small></article>
+      </div>
+    </div></section>
+
+    <section id="connect"><div class="wrap">
+      <div class="section-head"><div class="kicker">LET'S BE FRIENDS</div><h2>Connect with <em>Lin</em></h2><p>แวะมาคุยกับเด็ก ๆ ของลินกันได้น้า~</p></div>
+      <div class="social-grid">
+        <a class="social" href="https://www.khuiai.com/profile/Lalalin3" target="_blank" rel="noopener"><span class="ico">🦋</span><b>Khui AI</b><small>@Lalalin3</small></a>
+        <a class="social" href="https://www.xoxona.ai/th/profile/lalalin3" target="_blank" rel="noopener"><span class="ico">💗</span><b>Xoxona</b><small>@lalalin3</small></a>
+        <a class="social" href="https://www.instagram.com/homelin_lada?igsh=MXRtY2ExaHhhNHg0OQ%3D%3D&utm_source=qr" target="_blank" rel="noopener"><span class="ico">📷</span><b>Instagram</b><small>@homelin_lada</small></a>
+        <a class="social" href="https://vt.tiktok.com/ZSC5W1VFx/" target="_blank" rel="noopener"><span class="ico">♪</span><b>TikTok</b><small>@lalalinnla</small></a>
+        <a class="social" href="https://www.facebook.com/share/1B8eYtt94X/?mibextid=wwXIfr" target="_blank" rel="noopener"><span class="ico">f</span><b>Facebook</b><small>Lin Lalin</small></a>
+      </div>
+    </div></section>
+
+    <section id="support"><div class="wrap">
+      <div class="support">
+        <div><div class="kicker">A LITTLE LOVE GOES A LONG WAY</div><h3>Support <em style="color:var(--pink)">Lin</em> ♡</h3><p>ขอบคุณทุกการสนับสนุนที่มอบให้ลินนะคะ ทุกกำลังใจคือพลังเล็ก ๆ ที่ทำให้จักรวาลนี้สดใสขึ้นเสมอ ✨<br>สแกน QR Code เพื่อส่งกำลังใจให้ลินได้ตรงนี้เลย</p><span class="btn">Thank you for your kindness ♡</span></div>
+        <div class="qr"><div><div class="qr-box"><img src="assets/lin-donation-qr.jpeg" alt="Lin donation PromptPay QR Code"></div><small>DONATION QR · LIN'S WORLD</small></div></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><strong>Lin's World ♡</strong><br>Made with love, roses & stardust · © 2026</div></footer>
+  <script>
+    const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  </script>
+</body>
+</html>
